@@ -1,0 +1,46 @@
+name: Build profile
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # every day, refreshes the activity grid
+  workflow_dispatch:       # run by hand from the Actions tab
+  push:
+    branches: [main, master]
+    paths:
+      - "scripts/**"
+      - "assets/avatar.png"
+      - ".github/workflows/profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build SVGs
+        run: |
+          pip install pillow
+          python scripts/build.py
+        env:
+          # Optional: add a PROFILE_TOKEN secret (classic PAT, read:user) to count private contributions too
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update profile SVGs"
+            git push
+          fi

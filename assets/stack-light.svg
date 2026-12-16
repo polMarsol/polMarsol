@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="398" viewBox="0 0 880 398" role="img" aria-label="Tech stack">
+<title>Tech stack</title>
+<style>
+  text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace; }
+  .tx { fill: #1f2328; } .mu { fill: #656d76; } .ac { fill: #0969da; }
+  .f { animation: fade .5s ease-out both; }
+  .r { animation: rise .55s cubic-bezier(.2,.7,.2,1) both; }
+  .c { animation: lit .45s ease-out both; }
+  .k { animation: blink 1.1s steps(1) infinite; }
+  @keyframes fade { from { opacity: 0; } }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+  @keyframes lit  { from { fill: #ebeef2; opacity: .35; } }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g class="f" style="animation-delay:0.00s">
+<rect x="24" y="19" width="9" height="9" rx="1.5" fill="#0969da"/>
+<text x="42" y="28" font-size="15" font-weight="700" class="tx">stack</text>
+<text x="101.0" y="28" font-size="13" class="mu">$ ls ~/stack</text>
+<line x1="24" y1="42" x2="856" y2="42" stroke="#d0d7de" stroke-width="1"/>
+</g>
+<text class="mu f" style="animation-delay:0.20s" x="24" y="82" font-size="11" letter-spacing="1">LANGUAGES</text>
+<g class="r" style="animation-delay:0.20s"><rect x="144" y="66" width="77" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="154" y="75" width="6" height="6" rx="1" fill="#0969da"/><text x="168" y="82.5" font-size="12" class="tx">Python</text></g>
+<g class="r" style="animation-delay:0.24s"><rect x="229.2" y="66" width="63" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="239.2" y="75" width="6" height="6" rx="1" fill="#0969da"/><text x="253.2" y="82.5" font-size="12" class="tx">Java</text></g>
+<g class="r" style="animation-delay:0.28s"><rect x="300.0" y="66" width="77" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="310.0" y="75" width="6" height="6" rx="1" fill="#0969da"/><text x="324.0" y="82.5" font-size="12" class="tx">Kotlin</text></g>
+<g class="r" style="animation-delay:0.32s"><rect x="385.2" y="66" width="63" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="395.2" y="75" width="6" height="6" rx="1" fill="#0969da"/><text x="409.2" y="82.5" font-size="12" class="tx">Dart</text></g>
+<g class="r" style="animation-delay:0.36s"><rect x="456.0" y="66" width="41" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="466.0" y="75" width="6" height="6" rx="1" fill="#0969da"/><text x="480.0" y="82.5" font-size="12" class="tx">C</text></g>
+<g class="r" style="animation-delay:0.40s"><rect x="505.2" y="66" width="106" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="515.2" y="75" width="6" height="6" rx="1" fill="#0969da"/><text x="529.2" y="82.5" font-size="12" class="tx">JavaScript</text></g>
+<g class="r" style="animation-delay:0.44s"><rect x="619.2" y="66" width="106" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="629.2" y="75" width="6" height="6" rx="1" fill="#0969da"/><text x="643.2" y="82.5" font-size="12" class="tx">TypeScript</text></g>
+<g class="r" style="animation-delay:0.48s"><rect x="733.2" y="66" width="56" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="743.2" y="75" width="6" height="6" rx="1" fill="#0969da"/><text x="757.2" y="82.5" font-size="12" class="tx">PHP</text></g>
+<g class="r" style="animation-delay:0.52s"><rect x="144" y="98" width="63" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="154" y="107" width="6" height="6" rx="1" fill="#0969da"/><text x="168" y="114.5" font-size="12" class="tx">Bash</text></g>
+<text class="mu f" style="animation-delay:0.56s" x="24" y="152" font-size="11" letter-spacing="1">AI / ML</text>
+<g class="r" style="animation-delay:0.56s"><rect x="144" y="136" width="120" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="154" y="145" width="6" height="6" rx="1" fill="#54aeff"/><text x="168" y="152.5" font-size="12" class="tx">scikit-learn</text></g>
+<g class="r" style="animation-delay:0.60s"><rect x="272.4" y="136" width="164" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="282.4" y="145" width="6" height="6" rx="1" fill="#54aeff"/><text x="296.4" y="152.5" font-size="12" class="tx">TensorFlow / Keras</text></g>
+<g class="r" style="animation-delay:0.64s"><rect x="444.0" y="136" width="84" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="454.0" y="145" width="6" height="6" rx="1" fill="#54aeff"/><text x="468.0" y="152.5" font-size="12" class="tx">XGBoost</text></g>
+<g class="r" style="animation-delay:0.68s"><rect x="536.4" y="136" width="92" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="546.4" y="145" width="6" height="6" rx="1" fill="#54aeff"/><text x="560.4" y="152.5" font-size="12" class="tx">LightGBM</text></g>
+<g class="r" style="animation-delay:0.72s"><rect x="636.0" y="136" width="92" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="646.0" y="145" width="6" height="6" rx="1" fill="#54aeff"/><text x="660.0" y="152.5" font-size="12" class="tx">CatBoost</text></g>
+<g class="r" style="animation-delay:0.76s"><rect x="735.6" y="136" width="63" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="745.6" y="145" width="6" height="6" rx="1" fill="#54aeff"/><text x="759.6" y="152.5" font-size="12" class="tx">SHAP</text></g>
+<g class="r" style="animation-delay:0.80s"><rect x="144" y="168" width="77" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="154" y="177" width="6" height="6" rx="1" fill="#54aeff"/><text x="168" y="184.5" font-size="12" class="tx">Optuna</text></g>
+<g class="r" style="animation-delay:0.84s"><rect x="229.2" y="168" width="77" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="239.2" y="177" width="6" height="6" rx="1" fill="#54aeff"/><text x="253.2" y="184.5" font-size="12" class="tx">OpenCV</text></g>
+<g class="r" style="animation-delay:0.88s"><rect x="314.4" y="168" width="56" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="324.4" y="177" width="6" height="6" rx="1" fill="#54aeff"/><text x="338.4" y="184.5" font-size="12" class="tx">NLP</text></g>
+<text class="mu f" style="animation-delay:0.92s" x="24" y="222" font-size="11" letter-spacing="1">MOBILE</text>
+<g class="r" style="animation-delay:0.92s"><rect x="144" y="206" width="214" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="154" y="215" width="6" height="6" rx="1" fill="#0969da"/><text x="168" y="222.5" font-size="12" class="tx">Android · Jetpack Compose</text></g>
+<g class="r" style="animation-delay:0.96s"><rect x="366.0" y="206" width="84" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="376.0" y="215" width="6" height="6" rx="1" fill="#0969da"/><text x="390.0" y="222.5" font-size="12" class="tx">Flutter</text></g>
+<g class="r" style="animation-delay:1.00s"><rect x="458.4" y="206" width="77" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="468.4" y="215" width="6" height="6" rx="1" fill="#0969da"/><text x="482.4" y="222.5" font-size="12" class="tx">TFLite</text></g>
+<text class="mu f" style="animation-delay:1.04s" x="24" y="260" font-size="11" letter-spacing="1">BACKEND</text>
+<g class="r" style="animation-delay:1.04s"><rect x="144" y="244" width="84" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="154" y="253" width="6" height="6" rx="1" fill="#54aeff"/><text x="168" y="260.5" font-size="12" class="tx">FastAPI</text></g>
+<g class="r" style="animation-delay:1.08s"><rect x="236.4" y="244" width="70" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="246.4" y="253" width="6" height="6" rx="1" fill="#54aeff"/><text x="260.4" y="260.5" font-size="12" class="tx">Flask</text></g>
+<g class="r" style="animation-delay:1.12s"><rect x="314.4" y="244" width="77" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="324.4" y="253" width="6" height="6" rx="1" fill="#54aeff"/><text x="338.4" y="260.5" font-size="12" class="tx">Spring</text></g>
+<g class="r" style="animation-delay:1.16s"><rect x="399.59999999999997" y="244" width="99" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="409.59999999999997" y="253" width="6" height="6" rx="1" fill="#54aeff"/><text x="423.59999999999997" y="260.5" font-size="12" class="tx">REST APIs</text></g>
+<g class="r" style="animation-delay:1.20s"><rect x="506.4" y="244" width="84" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="516.4" y="253" width="6" height="6" rx="1" fill="#54aeff"/><text x="530.4" y="260.5" font-size="12" class="tx">Next.js</text></g>
+<g class="r" style="animation-delay:1.24s"><rect x="598.8" y="244" width="70" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="608.8" y="253" width="6" height="6" rx="1" fill="#54aeff"/><text x="622.8" y="260.5" font-size="12" class="tx">React</text></g>
+<text class="mu f" style="animation-delay:1.28s" x="24" y="298" font-size="11" letter-spacing="1">DATA</text>
+<g class="r" style="animation-delay:1.28s"><rect x="144" y="282" width="106" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="154" y="291" width="6" height="6" rx="1" fill="#0969da"/><text x="168" y="298.5" font-size="12" class="tx">PostgreSQL</text></g>
+<g class="r" style="animation-delay:1.32s"><rect x="258.0" y="282" width="92" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="268.0" y="291" width="6" height="6" rx="1" fill="#0969da"/><text x="282.0" y="298.5" font-size="12" class="tx">Firebase</text></g>
+<g class="r" style="animation-delay:1.36s"><rect x="357.6" y="282" width="92" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="367.6" y="291" width="6" height="6" rx="1" fill="#0969da"/><text x="381.6" y="298.5" font-size="12" class="tx">Supabase</text></g>
+<g class="r" style="animation-delay:1.40s"><rect x="457.20000000000005" y="282" width="77" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="467.20000000000005" y="291" width="6" height="6" rx="1" fill="#0969da"/><text x="481.20000000000005" y="298.5" font-size="12" class="tx">SQLite</text></g>
+<text class="mu f" style="animation-delay:1.44s" x="24" y="336" font-size="11" letter-spacing="1">INFRA</text>
+<g class="r" style="animation-delay:1.44s"><rect x="144" y="320" width="56" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="154" y="329" width="6" height="6" rx="1" fill="#54aeff"/><text x="168" y="336.5" font-size="12" class="tx">AWS</text></g>
+<g class="r" style="animation-delay:1.48s"><rect x="207.6" y="320" width="77" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="217.6" y="329" width="6" height="6" rx="1" fill="#54aeff"/><text x="231.6" y="336.5" font-size="12" class="tx">Docker</text></g>
+<g class="r" style="animation-delay:1.52s"><rect x="292.79999999999995" y="320" width="56" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="302.79999999999995" y="329" width="6" height="6" rx="1" fill="#54aeff"/><text x="316.79999999999995" y="336.5" font-size="12" class="tx">Git</text></g>
+<g class="r" style="animation-delay:1.56s"><rect x="356.4" y="320" width="135" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="366.4" y="329" width="6" height="6" rx="1" fill="#54aeff"/><text x="380.4" y="336.5" font-size="12" class="tx">GitHub Actions</text></g>
+<text class="mu f" style="animation-delay:1.60s" x="24" y="374" font-size="11" letter-spacing="1">SPOKEN</text>
+<g class="r" style="animation-delay:1.60s"><rect x="144" y="358" width="149" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="154" y="367" width="6" height="6" rx="1" fill="#0969da"/><text x="168" y="374.5" font-size="12" class="tx">Catalan · native</text></g>
+<g class="r" style="animation-delay:1.64s"><rect x="301.2" y="358" width="149" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="311.2" y="367" width="6" height="6" rx="1" fill="#0969da"/><text x="325.2" y="374.5" font-size="12" class="tx">Spanish · native</text></g>
+<g class="r" style="animation-delay:1.68s"><rect x="458.4" y="358" width="120" height="24" rx="5" fill="#f6f8fa" stroke="#d0d7de"/><rect x="468.4" y="367" width="6" height="6" rx="1" fill="#0969da"/><text x="482.4" y="374.5" font-size="12" class="tx">English · B2</text></g>
+</svg>
