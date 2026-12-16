@@ -29,20 +29,20 @@
 <text x="50" y="172" font-size="13" class="ac">a3f9c21</text>
 <text x="112.4" y="172" font-size="13" font-weight="700" fill="#a5d6ff">(HEAD -&gt; main)</text>
 <text x="229.4" y="172" font-size="13" class="tx">Started the MSc in Artificial Intelligence · UPC · UB · URV</text>
-<text x="856" y="172" font-size="12" class="mu" text-anchor="end">2026</text>
+<text x="856" y="172" font-size="12" class="mu" text-anchor="end">2026 – present</text>
 </g>
 <g class="r" style="animation-delay:0.85s">
 <circle cx="30" cy="189" r="4" fill="#388bfd" stroke="none"/>
 <text x="50" y="194" font-size="13" class="ac">7d41e08</text>
 <text x="112.4" y="194" font-size="13" class="tx">Graduated in Computer Engineering · UdL</text>
-<text x="856" y="194" font-size="12" class="mu" text-anchor="end">2026</text>
+<text x="856" y="194" font-size="12" class="mu" text-anchor="end">2022 – 2026</text>
 <text x="112.4" y="214" font-size="12" class="mu">Final average 8.47/10 · bachelor&#x27;s thesis NECODYS graded 10/10</text>
 </g>
 <g class="r" style="animation-delay:1.10s">
 <circle cx="30" cy="233" r="4" fill="#388bfd" stroke="none"/>
 <text x="50" y="238" font-size="13" class="ac">5c2b9a4</text>
 <text x="112.4" y="238" font-size="13" class="tx">Software Developer – AI &amp; ML @ ENGISOFT Cloud Services</text>
-<text x="856" y="238" font-size="12" class="mu" text-anchor="end">2025–26</text>
+<text x="856" y="238" font-size="12" class="mu" text-anchor="end">Oct 2025 – Jun 2026</text>
 <text x="112.4" y="258" font-size="12" class="mu">ML models for medical diagnosis and industrial anomaly detection; clinical dashboard with a</text>
 <text x="112.4" y="276" font-size="12" class="mu">Flask backend and REST APIs for real-time inference</text>
 </g>
@@ -50,7 +50,7 @@
 <circle cx="30" cy="295" r="4" fill="#388bfd" stroke="none"/>
 <text x="50" y="300" font-size="13" class="ac">1e8f3d7</text>
 <text x="112.4" y="300" font-size="13" class="tx">Full Stack Developer (internship) @ bonÀrea</text>
-<text x="856" y="300" font-size="12" class="mu" text-anchor="end">2024</text>
+<text x="856" y="300" font-size="12" class="mu" text-anchor="end">Jul – Aug 2024</text>
 <text x="112.4" y="320" font-size="12" class="mu">Lottery management module for the corporate intranet (HTML frontend, Java backend)</text>
 </g>
 <g class="r" style="animation-delay:1.60s">
