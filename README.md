@@ -20,8 +20,8 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img alt="GitHub contribution activity over the last year" src="assets/activity-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=202612161835">
+  <img alt="GitHub contribution activity over the last year" src="assets/activity-light.svg?v=202612161835" width="100%">
 </picture>
 
 <picture>
