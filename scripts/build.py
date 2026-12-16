@@ -38,12 +38,12 @@ ABOUT = (
 
 # (hash, title, body, date) — newest first
 COMMITS = [
-    ("a3f9c21", "Started the MSc in Artificial Intelligence · UPC · UB · URV", None, "2026"),
-    ("7d41e08", "Graduated in Computer Engineering · UdL", "Final average 8.47/10 · bachelor's thesis NECODYS graded 10/10", "2026"),
+    ("a3f9c21", "Started the MSc in Artificial Intelligence · UPC · UB · URV", None, "2026 – present"),
+    ("7d41e08", "Graduated in Computer Engineering · UdL", "Final average 8.47/10 · bachelor's thesis NECODYS graded 10/10", "2022 – 2026"),
     ("5c2b9a4", "Software Developer – AI & ML @ ENGISOFT Cloud Services",
-     "ML models for medical diagnosis and industrial anomaly detection; clinical dashboard with a Flask backend and REST APIs for real-time inference", "2025–26"),
+     "ML models for medical diagnosis and industrial anomaly detection; clinical dashboard with a Flask backend and REST APIs for real-time inference", "Oct 2025 – Jun 2026"),
     ("1e8f3d7", "Full Stack Developer (internship) @ bonÀrea",
-     "Lottery management module for the corporate intranet (HTML frontend, Java backend)", "2024"),
+     "Lottery management module for the corporate intranet (HTML frontend, Java backend)", "Jul – Aug 2024"),
     ("0b6a2f9", "Started Computer Engineering @ Universitat de Lleida", None, "2022"),
 ]
 
