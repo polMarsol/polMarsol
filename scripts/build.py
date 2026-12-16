@@ -7,6 +7,7 @@ Edit the CONTENT block below to change any text.
 """
 import json
 import os
+import re
 import random
 import urllib.request
 from datetime import date, datetime, timedelta
@@ -513,6 +514,12 @@ def main():
         ]:
             (OUT / f"{section}-{name}.svg").write_text(fn(t), encoding="utf-8")
         (OUT / f"activity-{name}.svg").write_text(build_activity(t, cal), encoding="utf-8")
+    if cal:
+        # GitHub caches README images by URL; a new version tag forces it to show the fresh grid
+        readme = ROOT / "README.md"
+        stamp = datetime.utcnow().strftime("%Y%m%d%H%M")
+        text = re.sub(r"assets/activity-(dark|light)\.svg(\?v=\d+)?", rf"assets/activity-\1.svg?v={stamp}", readme.read_text(encoding="utf-8"))
+        readme.write_text(text, encoding="utf-8")
     print("built", sorted(p.name for p in OUT.glob("*.svg")))
 
 
