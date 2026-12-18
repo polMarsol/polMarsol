@@ -399,12 +399,13 @@
 <rect class="c" style="animation-delay:1.77s" x="657.2" y="95.6" width="9.6" height="9.6" rx="2" fill="#ebeef2"/>
 <rect class="c" style="animation-delay:1.78s" x="657.2" y="107.2" width="9.6" height="9.6" rx="2" fill="#ebeef2"/>
 <rect class="c" style="animation-delay:1.79s" x="657.2" y="118.8" width="9.6" height="9.6" rx="2" fill="#b6e3ff"/>
-<rect class="c" style="animation-delay:1.80s" x="657.2" y="130.4" width="9.6" height="9.6" rx="2" fill="#ebeef2"/>
+<rect class="c" style="animation-delay:1.80s" x="657.2" y="130.4" width="9.6" height="9.6" rx="2" fill="#b6e3ff"/>
+<rect class="c" style="animation-delay:1.81s" x="657.2" y="142.0" width="9.6" height="9.6" rx="2" fill="#ebeef2"/>
 <text class="mu f" x="24" y="103.6" font-size="10">Mon</text>
 <text class="mu f" x="24" y="126.8" font-size="10">Wed</text>
 <text class="mu f" x="24" y="150.0" font-size="10">Fri</text>
-<g class="r" style="animation-delay:1.60s"><text x="686.4" y="94" font-size="15" font-weight="700" class="tx">639</text><text x="686.4" y="108" font-size="10" class="mu">contributions this year</text></g>
-<g class="r" style="animation-delay:1.75s"><text x="686.4" y="124" font-size="15" font-weight="700" class="tx">1</text><text x="686.4" y="138" font-size="10" class="mu">day current streak</text></g>
+<g class="r" style="animation-delay:1.60s"><text x="686.4" y="94" font-size="15" font-weight="700" class="tx">646</text><text x="686.4" y="108" font-size="10" class="mu">contributions this year</text></g>
+<g class="r" style="animation-delay:1.75s"><text x="686.4" y="124" font-size="15" font-weight="700" class="tx">2</text><text x="686.4" y="138" font-size="10" class="mu">day current streak</text></g>
 <g class="r" style="animation-delay:1.90s"><text x="686.4" y="154" font-size="15" font-weight="700" class="tx">8</text><text x="686.4" y="168" font-size="10" class="mu">day longest streak</text></g>
 <text class="mu f" x="54" y="187.2" font-size="10">less</text>
 <rect class="c" style="animation-delay:1.80s" x="86" y="178.2" width="10" height="10" rx="2" fill="#ebeef2"/>
@@ -413,5 +414,5 @@
 <rect class="c" style="animation-delay:2.04s" x="125" y="178.2" width="10" height="10" rx="2" fill="#0969da"/>
 <rect class="c" style="animation-delay:2.12s" x="138" y="178.2" width="10" height="10" rx="2" fill="#0a3069"/>
 <text class="mu f" x="155" y="187.2" font-size="10">more</text>
-<text class="mu f" x="668.8" y="187.2" font-size="10" text-anchor="end">synced 2026-12-17</text>
+<text class="mu f" x="668.8" y="187.2" font-size="10" text-anchor="end">synced 2026-12-18</text>
 </svg>
